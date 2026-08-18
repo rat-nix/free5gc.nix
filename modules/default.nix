@@ -35,7 +35,7 @@ in
 {
   meta.maintainers = with lib.maintainers; [ felbinger ];
 
-  options.services.free5GC = {
+  options.services.free5gc = {
     enable = mkEnableOption "free5GC";
   }
   // (builtins.listToAttrs (
